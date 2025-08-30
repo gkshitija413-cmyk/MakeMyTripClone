@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/MakeMyTripClone/static/css/main.19859d34.css",
+    "main.js": "/MakeMyTripClone/static/js/main.9ebaa92b.js",
+    "static/js/453.d407416e.chunk.js": "/MakeMyTripClone/static/js/453.d407416e.chunk.js",
+    "static/media/n9.jpeg": "/MakeMyTripClone/static/media/n9.ce5ee63e66db1b3abc84.jpeg",
+    "static/media/n14.jpeg": "/MakeMyTripClone/static/media/n14.5238f349c553fb7d45f5.jpeg",
+    "static/media/n5.jpeg": "/MakeMyTripClone/static/media/n5.ade58b70cc217f070d58.jpeg",
+    "static/media/n15.jpeg": "/MakeMyTripClone/static/media/n15.ff5258ae4438ed0cb0b5.jpeg",
+    "static/media/n6.jpeg": "/MakeMyTripClone/static/media/n6.096d1376933793ad7bac.jpeg",
+    "static/media/n2.jpeg": "/MakeMyTripClone/static/media/n2.6f864642515f7398c931.jpeg",
+    "static/media/n1.jpeg": "/MakeMyTripClone/static/media/n1.0724838a1e6dab987329.jpeg",
+    "static/media/n11.jpeg": "/MakeMyTripClone/static/media/n11.24b4fa8246a4e7164855.jpeg",
+    "static/media/n8.jpeg": "/MakeMyTripClone/static/media/n8.24e4cd3178b954c87f31.jpeg",
+    "static/media/n10.jpeg": "/MakeMyTripClone/static/media/n10.cc8977e552b2977f061c.jpeg",
+    "static/media/n7.jpeg": "/MakeMyTripClone/static/media/n7.626d1f4798152e7906e2.jpeg",
+    "static/media/n12.jpeg": "/MakeMyTripClone/static/media/n12.2d429afb7dc4eb6f93d6.jpeg",
+    "static/media/n13.jpeg": "/MakeMyTripClone/static/media/n13.c8dc65a4814c4dfdb04e.jpeg",
+    "static/media/n3.jpeg": "/MakeMyTripClone/static/media/n3.f88833bb330229235549.jpeg",
+    "static/media/n4.jpeg": "/MakeMyTripClone/static/media/n4.8694b61ea7fc12e19f4d.jpeg",
+    "index.html": "/MakeMyTripClone/index.html",
+    "main.19859d34.css.map": "/MakeMyTripClone/static/css/main.19859d34.css.map",
+    "main.9ebaa92b.js.map": "/MakeMyTripClone/static/js/main.9ebaa92b.js.map",
+    "453.d407416e.chunk.js.map": "/MakeMyTripClone/static/js/453.d407416e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.19859d34.css",
+    "static/js/main.9ebaa92b.js"
+  ]
+}
