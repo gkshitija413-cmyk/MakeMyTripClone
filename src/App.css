@@ -1,0 +1,1402 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.main {
+    margin: 0% 5%;
+}
+
+.body {
+    background-image: url(//imgak.mmtcdn.com/pwa_v3/pwa_commons_assets/desktop/bg6.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    color: white;
+    padding: 1% 0%;
+}
+
+.header img {
+    width: 60%;
+}
+
+.list_your_property,
+.introducing_myBiz,
+.my_trip {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin-left: 3%;
+    border-left: gray dotted;
+    border-width: 2px;
+}
+
+.list_your_property {
+    border: none;
+}
+
+.body p {
+    width: max-content;
+}
+
+.menu_logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 100%;
+}
+
+.login {
+    background-image: linear-gradient(to right, rgb(11, 178, 245), rgb(0, 89, 255));
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    margin: 0% 2%;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+}
+
+.login .write {
+    width: max-content;
+}
+
+.login_logo i {
+    margin-left: 20%;
+}
+
+.arrow i {
+    margin-left: 30%;
+}
+
+.inr_english {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr .5fr;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.205);
+}
+
+.inr_english img {
+    width: 50%;
+}
+
+.inr_english .flag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero {
+    position: relative;
+}
+
+.detail {
+    margin: 5% 0%;
+    height: 53vh;
+    width: 100%;
+    background-color: white;
+    position: relative;
+    z-index: 1;
+    border-radius: 10px;
+    padding: 13vh 0vh 0vh 0vh;
+}
+
+.opt {
+    position: absolute;
+    height: 15vh;
+    width: 82%;
+    top: -8vh;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 2;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.329);
+}
+
+.opt i {
+    font-size: 180%;
+}
+
+.f {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    align-items: end;
+    height: 98%;
+}
+
+.f:hover {
+    color: rgb(12, 107, 184);
+    border-bottom: rgb(12, 107, 184) solid;
+}
+
+.f .write {
+    padding-bottom: 10%;
+}
+
+.checkbox {
+    position: relative;
+}
+
+.checkbox p {
+    position: absolute;
+    right: 2%;
+    top: 1%;
+}
+
+.checkbox label {
+    padding-left: 2%;
+}
+
+.rout {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr 1fr 2fr;
+    border: gray solid 0.1px;
+    border-radius: 3px;
+    margin: 1% 2%;
+}
+
+.from,
+.to,
+.departure,
+.return,
+.travellers {
+    border: gray solid 0.1px;
+    padding: 5%;
+}
+
+.area_from {
+    position: relative;
+}
+
+.twist {
+    position: absolute;
+    color: black;
+    background-color: aliceblue;
+    right: 0%;
+    top: 50%;
+    transform: translate(90%, -50%);
+    border: black solid 0.1px;
+    padding: 3%;
+    border-radius: 25px;
+}
+
+.t,
+.chat .type .write,
+.t p {
+    display: inline-block;
+    padding: 0px 3px;
+}
+
+.chat .type .write .h4 {
+    background-image: linear-gradient(to right, rgb(9, 236, 179), rgb(6, 148, 101));
+    padding: 0 3px;
+    border-radius: 4px;
+    color: white;
+}
+
+.chat {
+    margin: 0% 2%;
+    display: grid;
+    grid-template-columns: 8fr 2fr;
+    position: relative;
+    height: 10vh;
+}
+
+.t {
+    border: gray solid 0.1px;
+    position: relative;
+    top: 2%;
+    border-radius: 4px;
+    padding: 1%;
+}
+
+.tracker {
+    margin: 3%;
+    border: gray solid 0.1px;
+    width: 80%;
+    border-radius: 4px;
+}
+
+.tracker .trac_box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.tracker p {
+    display: inline-block;
+    margin-left: 4%;
+}
+
+.cancellation p {
+    display: inline-block;
+    padding-left: 1%;
+}
+
+.cancellation {
+    margin: 2% 2%;
+    position: relative;
+    padding: 1%;
+    border: solid rgb(122, 169, 175) 0.1px;
+    background-image: linear-gradient(to right, white, white, white, rgb(107, 156, 219));
+}
+
+.search {
+    position: absolute;
+    bottom: 0%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    z-index: 1;
+    background-image: linear-gradient(to right, rgb(11, 178, 245), rgb(0, 89, 255));
+    padding: 0.5% 2%;
+    border-radius: 25px;
+    color: white;
+}
+
+.cancellation i {
+    position: absolute;
+    right: 1%;
+}
+
+.main_end {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    width: 80%;
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.myf.active {
+    color: rgb(12, 107, 184);
+    border-bottom: rgb(12, 107, 184) solid;
+}
+
+.mymain {
+    margin: 0% 5%;
+}
+
+.mybody {
+    background-image: url(//imgak.mmtcdn.com/pwa_v3/pwa_commons_assets/desktop/bg6.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.myheader {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    color: white;
+    padding: 1% 0%;
+}
+
+.myheader img {
+    width: 60%;
+}
+
+.mylist_your_property,
+.myintroducing_myBiz,
+.mymy_trip {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin-left: 3%;
+    border-left: gray dotted;
+    border-width: 2px;
+}
+
+.mylist_your_property {
+    border: none;
+}
+
+.mybody p {
+    width: max-content;
+}
+
+.mymenu_logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.my1);
+    border-radius: 100%;
+}
+
+.mylogin {
+    background-image: linear-gradient(to right, rgb(11, 178, 245), rgb(0, 89, 255));
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    margin: 0% 2%;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+}
+
+.mylogin .mywrite {
+    width: max-content;
+}
+
+.mylogin_logo i {
+    margin-left: 20%;
+}
+
+.myarrow i {
+    margin-left: 30%;
+}
+
+.myinr_english {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr .5fr;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.205);
+}
+
+.myinr_english img {
+    width: 50%;
+}
+
+.myinr_english .myflag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.myhero {
+    position: relative;
+
+}
+
+.my_checkbox {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    text-align: center;
+}
+
+.left {
+    position: relative;
+    left: 85%;
+    color: black;
+    font-weight: 600;
+}
+
+.c {
+    background-color: rgba(64, 224, 208, 0.219);
+    border: rgb(0, 162, 255) 0.1px solid;
+}
+
+.mydetail {
+    margin: 5% 0%;
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    position: relative;
+    z-index: 1;
+    border-radius: 10px;
+    padding: 13vh 0vh 4vh 0vh;
+}
+
+.myfdetail {
+    margin: 5% 0%;
+    height: 70vh;
+    width: 100%;
+    background-color: white;
+    position: relative;
+    z-index: 1;
+    border-radius: 10px;
+    padding: 3vh 0vh 0vh 0vh;
+}
+
+.myopt {
+    position: absolute;
+    height: 15vh;
+    width: 82%;
+    top: -8vh;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 2;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.329);
+}
+
+.myopt i {
+    font-size: 180%;
+}
+
+.myf {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    align-items: end;
+    height: 98%;
+}
+
+.myf:hover {
+    color: rgb(12, 107, 184);
+    border-bottom: rgb(12, 107, 184) solid;
+}
+
+.myf .mywrite {
+    padding-bottom: 10%;
+}
+
+.mycheckbox {
+    position: relative;
+}
+
+.mycheckbox p {
+    position: absolute;
+    right: 2%;
+    top: 1%;
+}
+
+.mycheckbox label {
+    padding-left: 2%;
+}
+
+.myrout {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr 1fr 2fr;
+    border: gray solid 0.1px;
+    border-radius: 3px;
+    margin: 1% 2%;
+}
+
+.mytrout {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr 1fr;
+    border: gray solid 0.1px;
+    border-radius: 3px;
+    margin: 1% 2%;
+}
+
+.myvrout {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    border: gray solid 0.1px;
+    border-radius: 3px;
+    margin: 1% 2%;
+}
+
+.myvcheckbox p {
+    position: absolute;
+    right: 50%;
+    top: 14%;
+    color: blue;
+    transform: translateX(50%);
+    font-weight: 600;
+}
+
+.mybrout {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    border: gray solid 0.1px;
+    border-radius: 3px;
+    margin: 1% 2%;
+}
+
+.myfrom,
+.myto,
+.mydeparture,
+.myreturn,
+.mytravellers {
+    border: gray solid 0.1px;
+    padding: 5%;
+}
+
+.myarea_from {
+    position: relative;
+}
+
+.mytwist {
+    position: absolute;
+    color: black;
+    background-color: aliceblue;
+    right: 0%;
+    top: 50%;
+    transform: translate(90%, -50%);
+    border: black solid 0.1px;
+    padding: 3%;
+    border-radius: 25px;
+}
+
+.mmyr_date {
+    display: flex;
+    align-items: end;
+}
+
+.mmyr_date h2,
+.mmyr_date p {
+    display: inline-block;
+    margin: 0;
+}
+
+.recomand {
+    width: max-content;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.recomand a {
+    border: gray solid 0.1px;
+    margin-left: 2px;
+}
+
+.myt,
+.mychat .mytype .mywrite,
+.myt p {
+    display: inline-block;
+    padding: 0px 3px;
+}
+
+.mychat .mytype .mywrite .myh4 {
+    background-image: linear-gradient(to right, rgb(9, 236, 179), rgb(6, 148, 101));
+    padding: 0 3px;
+    border-radius: 4px;
+    color: white;
+}
+
+.mychat {
+    margin: 0% 2%;
+    display: grid;
+    grid-template-columns: 8fr 2fr;
+    position: relative;
+    height: 10vh;
+}
+
+.myt {
+    border: gray solid 0.1px;
+    position: relative;
+    top: 2%;
+    border-radius: 4px;
+    padding: 1%;
+}
+
+.mytracker {
+    margin: 3%;
+    border: gray solid 0.1px;
+    width: 80%;
+    border-radius: 4px;
+}
+
+.mytracker .mytrac_box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.mytracker p {
+    display: inline-block;
+    margin-left: 4%;
+}
+
+.mycancellation p {
+    display: inline-block;
+    padding-left: 1%;
+}
+
+.mycancellation {
+    margin: 4% 2% 2% 2%;
+    position: relative;
+    padding: 1%;
+    border: solid rgb(122, 169, 175) 0.1px;
+    background-image: linear-gradient(to right, white, white, white, rgb(107, 156, 219));
+}
+
+.mysearch {
+    position: absolute;
+    bottom: 0%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    z-index: 1;
+    background-image: linear-gradient(to right, rgb(11, 178, 245), rgb(0, 89, 255));
+    padding: 0.5% 2%;
+    border-radius: 25px;
+    color: white;
+}
+
+.mycancellation i {
+    position: absolute;
+    right: 1%;
+}
+
+.mymain_end {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    width: 90%;
+    margin: auto;
+    border: solid 0.1px;
+    border-radius: 50px;
+    padding: 1% 2%;
+}
+
+.mywhere2go,
+.myIns,
+.myExp,
+.myMice,
+.myGift {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    width: max-content;
+}
+
+.myb_logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.myaddver {
+    display: grid;
+    grid-template-columns: 0.3fr 0.7fr;
+    margin: 1% 5%;
+}
+
+.myadd_img img {
+    height: 80%;
+    width: 100%;
+    border-radius: 0px 50px 50px 0px;
+}
+
+.mycontent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(-7%);
+}
+
+.mysponsored {
+    margin: 0% 5%;
+}
+
+.myloginpage {
+    display: none;
+}
+
+.myloginpage.active {
+    display: block;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 3;
+}
+
+
+.login-container {
+    position: absolute !important;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 3;
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.mylanguage_popup {
+    position: absolute !important;
+    top: 10%;
+    right: 5%;
+    z-index: 3;
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.cswap-btn {
+    position: absolute;
+    top: 56%;
+    left: 25.25%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+    color: #0078ff;
+    transition: transform 0.2s ease;
+}
+
+.cswap-btn:hover {
+    transform: rotate(180deg);
+}
+
+.swap-btn {
+    position: absolute;
+    top: 60%;
+    left: 39.65%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+    color: #0078ff;
+    transition: transform 0.2s ease;
+}
+
+.swap-btn:hover {
+    transform: rotate(180deg);
+}
+
+.trainswap-btn {
+    position: absolute;
+    top: 54%;
+    left: 31.2%;
+    background-color: rgba(255, 255, 255, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+    color: #0078ff;
+    transition: transform 0.2s ease;
+}
+
+.trainswap-btn:hover {
+    transform: rotate(180deg);
+}
+
+.holiswap-btn {
+    position: absolute;
+    top: 53%;
+    left: 23.5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+    color: #0078ff;
+    transition: transform 0.2s ease;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.holiswap-btn:hover {
+    transform: rotate(180deg);
+}
+
+.fswap-btn {
+    position: absolute;
+    top: 38%;
+    left: 25.3%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+    color: #0078ff;
+    transition: transform 0.2s ease;
+}
+
+.fswap-btn:hover {
+    transform: rotate(180deg);
+}
+
+.mylanguage_popup form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    background-color: #0056b3;
+}
+
+.forgot-password {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.forgot-password a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+.mylang {
+    display: none;
+}
+
+.mylang.active {
+    display: block;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 3;
+    background: #ffffff;
+    padding: 20px 40px 20px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.mylang.active * {
+    display: block;
+    width: 100%;
+    padding: 3%;
+    margin: 0%;
+}
+
+button {
+    border: none;
+}
+
+.myprint {
+    font-size: 14px;
+    margin: 0% 5%
+}
+
+.myprint p {
+    margin: 1% 0%;
+}
+
+.mythree {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 5% 5% 2% 5%;
+    background-color: azure;
+    margin-top: 2%;
+}
+
+.myblack {
+    position: relative;
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    padding: 3%;
+}
+
+.myc {
+    font-size: 15px;
+    position: absolute;
+    top: 50%;
+    right: 2%;
+
+}
+
+.myslider1 {
+    margin: 0% 5%;
+}
+
+.myslider1 img {
+    height: 200px;
+}
+
+.link-button {
+    color: #007bff;
+    background: none;
+    border: none;
+    padding: 0;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+}
+
+
+
+/* <----------------------------------> */
+
+
+
+
+
+.currency-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 200px;
+    padding: 24px 24px 48px 24px;
+}
+
+.currency-header {
+    display: flex;
+    align-items: center;
+}
+
+/* Lowest Rate */
+.lowest-rate-inner {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.lowest-rate-text {
+    font-weight: 600;
+    color: #00897b;
+    font-size: 14px;
+}
+
+/* Price Ticker */
+.price-ticker {
+    height: 60px;
+    overflow: hidden;
+}
+
+.price-ticker ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    animation: tickerMove 8s infinite linear;
+}
+
+.price-ticker li {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    padding: 6px 0;
+}
+
+.price-ticker .rate {
+    color: #2b825e;
+    font-weight: 600;
+}
+
+@keyframes tickerMove {
+    0% {
+        transform: translateY(0);
+    }
+
+    25% {
+        transform: translateY(-60px);
+    }
+
+    50% {
+        transform: translateY(-120px);
+    }
+
+    75% {
+        transform: translateY(-180px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Delivery text */
+.delivery-text {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #444;
+}
+
+.highlight {
+    color: #2b825e;
+    font-weight: 700;
+}
+
+/* Cards Section */
+.card-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card-left img {
+    border-radius: 4px;
+}
+
+.card-right {
+    flex: 1;
+    margin-left: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-header a {
+    color: #1976d2;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.card-header a:hover {
+    text-decoration: underline;
+}
+
+.card-details span {
+    display: block;
+    font-size: 13px;
+    color: #555;
+}
+
+/* Note */
+.note {
+    margin-top: 20px;
+    background: linear-gradient(90deg, #e4fbf4 0%, #ffffff 100%);
+    border-radius: 4px;
+    padding: 8px;
+    color: #4a4a4a;
+    font-size: 13px;
+}
+
+
+
+/* <----------------------------------->  */
+
+
+
+.insurance-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 24px;
+}
+
+/* Left Section */
+.insurance-left {
+    flex: 1;
+}
+
+.insurance-heading {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.insurance-highlight {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #007e7d;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.insurance-offers {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.offer-item {
+    display: flex;
+    gap: 12px;
+}
+
+.offer-content h5 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.offer-content p {
+    font-size: 14px;
+    color: #555;
+}
+
+.insurance-right {
+    max-height: 300px;
+    /* adjust as per your layout */
+    overflow-y: auto;
+    /* vertical scroll */
+    overflow-x: hidden;
+    /* hide horizontal scroll */
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+}
+
+/* optional: style the scrollbar */
+.insurance-right::-webkit-scrollbar {
+    width: 6px;
+}
+
+.insurance-right::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 8px;
+}
+
+.insurance-right::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 8px;
+}
+
+.insurance-right::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
+
+/* Right Section */
+
+
+.orders-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #008cff;
+    font-weight: 600;
+}
+
+.discount-banner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #e6f7f7;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.discount-title {
+    font-weight: bold;
+    font-size: 16px;
+    color: #007e7d;
+}
+
+.discount-subtitle {
+    font-size: 14px;
+    color: #007e7d;
+}
+
+/* Destination */
+.destination-section h5 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.destination-section p {
+    font-size: 13px;
+    color: #777;
+}
+
+.popular-label {
+    display: block;
+    margin: 6px 0;
+    font-weight: 500;
+}
+
+.popular-destinations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.destination-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.other-country {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+/* Travel Date */
+.date-section {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.section-label {
+    font-weight: 600;
+    color: #333;
+}
+
+.date-range {
+    display: flex;
+    gap: 6px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Travellers */
+.traveller-section {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.traveller-section .note {
+    font-size: 12px;
+    color: #777;
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.counter button {
+    background: #fff;
+    border: 1px solid #008cff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Special Plans */
+.special-plans p {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.tags {
+    display: flex;
+    gap: 10px;
+}
+
+.tag {
+    background: #f0f0f0;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.tag.student {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Button */
+.view-plans-btn {
+    background: #008cff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.view-plans-btn:hover {
+    background: #0070d1;
+}
+
+/* Footer Note */
+.footer-note {
+    font-size: 12px;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+
+
+/* <----------------------------------> */
+
+
+
+
+.landingContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    border: solid black 0.1px;
+    border-radius: 25px;
+    background-color: whitesmoke;
+    margin-bottom: 10px;
+}
+
+.landingContainer img {
+    height: 100%;
+    width: 100%;
+    border-radius: 50px;
+}
+
+.imgf {
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    border: solid black 1.5px;
+}
+
+.myland {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr;
+    padding: 20px;
+}
